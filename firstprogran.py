@@ -1,0 +1,5 @@
+print("name:Kavya")
+print("roll no:125")
+print("university:Malla reddy vishwavidyapeeth")
+print("dept:CSD")
+print("cgpa:8.3")
